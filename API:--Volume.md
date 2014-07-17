@@ -65,12 +65,14 @@ Mutes the media stream
 
 ### Ringer Modes
 
-Sets ringer modes:  Silent, Vibrate or Normal.  Percentage Arg only applies to the 'Normal' call, returning the percentage value of the current ringer volume.
+Sets ringer modes:  Silent, Vibrate or Normal.  Percentage Boolean only applies to the 'Normal' call, returning the percentage value of the current ringer volume.
 
 
 `@percentage -  Boolean, true`
 
-`@returnVal -  Int, Current Value`
+`@returnVal -  String, 'vibrate/silent'`
+
+`@returnVal -  Int, Current value. <-  @.normal({});'
 
 `window.volumecontrols.vibrate({success:function(returnVal){}});`
 
