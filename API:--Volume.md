@@ -12,7 +12,7 @@ Increases audio stream by one.
 
 `@toast -  Boolean, true`
 
-`@returnVal-  Int, New Current Value`
+`@returnVal - Int, New Current Value`
 
 `window.volumecontrols.up({stream:arg, toast:arg, success:function(returnVal){}});`
 
@@ -28,7 +28,7 @@ Decreases audio stream by one.
 
 `@toast -  Boolean, true`
 
-`@returnVal-  Int, New Current Value`
+`@returnVal - Int, New Current Value`
 
 `window.volumecontrols.down({stream:arg, toast:arg, success:function(returnVal){}});`
 
@@ -46,7 +46,7 @@ Sets volume to passed percentage value.
 
 `@toast -  Boolean, true`
 
-`@returnVal-  Int, New Current Percentage Value`
+`@returnVal - Int, New Current Percentage Value`
 
 `window.volumecontrols.percentage({stream:arg, toast:arg, value:int, success:function(returnVal){}});`
 
@@ -58,8 +58,22 @@ Sets volume to passed percentage value.
 
 Mutes the media stream
 
-`@returnVal-  Int, 0`
+`@returnVal - Int, 0`
 
 `window.volumecontrols.mute({success:function(returnVal){ //dosomething}});`
 
 
+### Ringer Modes
+
+Sets ringer modes:  Silent, Vibrate or Normal.  Percentage Arg only applies to the 'Normal' call, returning the percentage value of the current ringer volume.
+
+
+`@percentage -  Boolean, true`
+
+`@returnVal -  Int, Current Value`
+
+`window.volumecontrols.vibrate({success:function(returnVal){}});`
+
+`window.volumecontrols.silent({success:function(returnVal){}});`
+
+`window.volumecontrols.normal({percentage:boolean, success:function(returnVal){}});`
