@@ -15,3 +15,5 @@ Fullscreen API is maintained via the Status Bar plugin:  https://github.com/apac
 ---
 
 Crosswalk provides a solid, singular webview experience.  Yes it increases the application size but it is worth it.  DOMod developers will have a unified platform to develop for, no matter the device.  The Crosswalk webview is cutting edge allowing for newer features possibly not found on a devices native webview with an active development team and community!  
+
+Crosswalk also allows for newer Web API calls, like the Screen Orientation controls.  
