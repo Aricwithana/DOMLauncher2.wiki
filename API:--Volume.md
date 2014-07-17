@@ -2,7 +2,7 @@ The Volume Controls Cordova Plugin allows a user to get/set the ringer volume/mo
 
 The system Toast window is disabled by default. It can be flagged as enabled to show it when volume values are changed.
 
-## **Volume Values**
+---
 
 ### Value Up
 
@@ -12,10 +12,13 @@ Increases audio stream by one.
 
 `@toast -  Boolean, true`
 
+`@returnVal-  Int, New Current Value`
+
 `window.volumecontrols.up({stream:arg, toast:arg, success:function(returnVal){}});`
 
 `window.volumecontrols.up({stream:'ringer', toast:true});`
 
+---
 
 ### Value Down
 
@@ -25,6 +28,38 @@ Decreases audio stream by one.
 
 `@toast -  Boolean, true`
 
+`@returnVal-  Int, New Current Value`
+
 `window.volumecontrols.down({stream:arg, toast:arg, success:function(returnVal){}});`
 
 `window.volumecontrols.down({stream:'media'});`
+
+---
+
+### Percentage
+
+Sets volume to passed percentage value.
+
+`@value - Int, 0-100`
+
+`@stream - String, 'ringer/media'`
+
+`@toast -  Boolean, true`
+
+`@returnVal-  Int, New Current Percentage Value`
+
+`window.volumecontrols.percentage({stream:arg, toast:arg, value:int, success:function(returnVal){}});`
+
+`window.volumecontrols.percentage({stream:'ringer', value:63});`
+
+---
+
+### Mute
+
+Mutes the media stream
+
+`@returnVal-  Int, 0`
+
+`window.volumecontrols.mute({success:function(returnVal){ //dosomething}});`
+
+
