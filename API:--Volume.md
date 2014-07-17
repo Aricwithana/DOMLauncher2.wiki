@@ -14,7 +14,7 @@ Increases audio stream by one.
 
 `window.volumecontrols.up({stream:arg, toast:arg, success:function(returnVal){}});`
 
-`window.volumecontrols.up({'ringer', toast:true});`
+`window.volumecontrols.up({stream:'ringer', toast:true});`
 
 
 ### Value Down
@@ -27,4 +27,4 @@ Decreases audio stream by one.
 
 `window.volumecontrols.down({stream:arg, toast:arg, success:function(returnVal){}});`
 
-`window.volumecontrols.down({'media', toast:true});`
+`window.volumecontrols.down({stream:'media'});`
