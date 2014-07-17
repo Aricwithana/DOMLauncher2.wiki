@@ -98,6 +98,8 @@ Check the current ringer mode/value.
 
 ### Media Checks
 
+Check the current media mode/value.
+
 `window.volumecontrols.check({stream:'media', flag:'percentage'});  <- @returnVal - Int, Current Value as percentage`
 
 `window.volumecontrols.check({stream:'media', flag:'max'});  <- @returnVal - Int, Max Value`
