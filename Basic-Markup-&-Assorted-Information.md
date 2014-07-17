@@ -1,3 +1,5 @@
+### Markup
+
 A DOMod Interface is the same as any other web technologies application.  The only requirement is to link in the 'cordova.js' file in the header.
 
 ---
@@ -19,6 +21,8 @@ A DOMod Interface is the same as any other web technologies application.  The on
 &lt;/body&gt;<br />
 &lt;/html&gt;
 
+
+### Application Icons
 ---
 
 Installed application icons are stored in DOMLaunchers data folder.  To access for image elements or for CSS use, reference this path:
@@ -27,6 +31,8 @@ Installed application icons are stored in DOMLaunchers data folder.  To access f
 
 For more information refer to the Installed Apps Cordova plugin.
 
+
+### Cordova Plugin API success syntax
 ---
 
 All DOMLauncher maintained Cordova plugins come with the standard success call.  Success calls returns a JSON object with a single value with a key of 'returnVal'.      
