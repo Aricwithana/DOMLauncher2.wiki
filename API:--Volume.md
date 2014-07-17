@@ -62,11 +62,11 @@ Mutes the media stream
 
 `window.volumecontrols.mute({success:function(returnVal){ //dosomething}});`
 
+---
 
 ### Ringer Modes
 
 Sets ringer modes:  Silent, Vibrate or Normal.  Percentage Boolean only applies to the 'Normal' call, returning the percentage value of the current ringer volume.
-
 
 `@percentage -  Boolean, true`
 
@@ -79,3 +79,27 @@ Sets ringer modes:  Silent, Vibrate or Normal.  Percentage Boolean only applies 
 `window.volumecontrols.silent({success:function(returnVal){}});`
 
 `window.volumecontrols.normal({percentage:boolean, success:function(returnVal){}});`
+
+---
+
+### Ringer Checks
+
+Check the current ringer mode/value.
+
+`window.volumecontrols.check({stream:'ringer', flag:'mode'});  <- @returnVal - String, 'silent/vibrate/normal'`
+
+`window.volumecontrols.check({stream:'ringer', flag:'max'});  <- @returnVal - Int, Max Value`
+
+`window.volumecontrols.check({stream:'ringer', flag:'percentage'});  <- @returnVal - Int, Current Value as percentage`
+
+`window.volumecontrols.check({stream:'ringer'});  <- @returnVal - Int, Current Value`
+
+---
+
+### Media Checks
+
+`window.volumecontrols.check({stream:'media', flag:'percentage'});  <- @returnVal - Int, Current Value as percentage`
+
+`window.volumecontrols.check({stream:'media', flag:'max'});  <- @returnVal - Int, Max Value`
+
+`window.volumecontrols.check({stream:'media'});   <- @returnVal - Int, Current Value`
