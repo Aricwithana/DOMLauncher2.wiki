@@ -6,7 +6,7 @@ DOMLauncher is mainly a shell application providing expanded API access to your 
 
 While everything is all awesome and stuff, there are two current pitfalls:
 
-Native Home Widgets
+Native Home Widgets<br>
 Add Shortcut to Home
 
 Both of these can be done but are beyond my current ability/time to do so.  I personally use neither of these features so their priority from myself is lower.  With DOMLauncher being open and available hopefully someone reading this that enjoys DOMLauncher would write a plugin!
