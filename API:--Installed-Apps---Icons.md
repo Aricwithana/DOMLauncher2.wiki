@@ -1,6 +1,6 @@
 ## **Get Installed:** 
 
-'window.installedapps.getIcons({success:iconsGenerated});
+`window.installedapps.getIcons({success:iconsGenerated});`
 
 Success returns true when complete.  Application icons are saved to the applications data folder under their package name.    
 
