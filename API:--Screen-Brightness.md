@@ -57,7 +57,7 @@ Toggles screen auto brightness.
 
 ## **Check:**
 
-Disables screen auto brightness.
+Returns the current brightness value or auto brightness mode.
 
 `@flag- String, 'mode/value'`<br>
 `@return mode - String, 'enabled/disabled'`<br>
