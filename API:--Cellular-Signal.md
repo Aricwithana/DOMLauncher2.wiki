@@ -1,7 +1,7 @@
 ## **Enable:** 
 
 `@return - String, 'enabled'`<br>
-'@callback - String, function name when listener fires.`<br>
+`@callback - String, function name when listener fires.`<br>
 `window.cellsignal.enable({callback:'cellularSignal', success:cellEnabled});`
 
 This plugin adds a phoneStateListener returning the current cellular level when the level changes.  When a change occurs the plugin uses 'this.webView.sendJavascript()' to trigger the passed function.  
