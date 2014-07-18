@@ -19,9 +19,7 @@ Success returns true when complete.  Application icons are saved to the applicat
 
 `var appListArray = JSON.parse(returnVal.returnVal);`
 
-Each object in the array has up to four keys:  **name, package, activity, path**.
-
-Sample-
+Each object in the array has up to four keys:
 
 **Name**:  Calendar
 
