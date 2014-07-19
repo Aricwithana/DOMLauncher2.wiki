@@ -2,6 +2,8 @@ This plugin uses a Java timer.  I would like to do a listener of some sorts but 
 
 Notice that the triggered function is passed as a string.  This is because the sendJavascript builds the function call and then is evaluated once inside the webview.
 
+The timer disables and re-enables automatically when application is paused and resumed.
+
 ## **Enable:** 
 
 `@flag - String, 'sms/calls'`<br>
