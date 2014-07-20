@@ -6,8 +6,8 @@ By default, DMDs rotate.  Orientation locks can be set on DMD load.
 
 ## **Quick Calls**
 
-`screen.unlockOrientation();`
-`screen.lockOrientation('portrait');`
+`screen.unlockOrientation();`<br>
+`screen.lockOrientation('portrait');`<br>
 `screen.lockOrientation('landscape');`
 
 ---
