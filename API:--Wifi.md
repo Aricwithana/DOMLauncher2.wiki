@@ -15,7 +15,7 @@ Notice that the triggered function is passed as a string.  This is because the s
 
 ## **Disabled:** 
 
-`@return - String, 'enabled'`<br>
+`@return - String, 'disabled'`<br>
 `@callback - String, function name when listener fires.`<br>
 `window.wificontrols.disable({callback:'wifiSignal', success:wifiDisabled});`
 
