@@ -1,5 +1,3 @@
-Success callbacks will return null if Bluetooth is not available.
-
 ## **Enable:** 
 
 `@return - String, 'enabled'`<br>
