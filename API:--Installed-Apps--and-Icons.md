@@ -33,7 +33,7 @@ Each object in the array has up to four keys:
 
 **Package**:  com.android.calendar
 
-**Activity**:  .Calendar  - Note - Not all applications have an 'activity'.  Value will be undefined.
+**Activity**:  .Calendar
 
 **Path**:  Full icon path as shown above.
 
