@@ -1,8 +1,16 @@
-## **Get Installed:** 
+## **Get Icon:** 
+
+`@package- String, 'com.android.calendar'`<br>
+`@return- String, 'file:///data/data/com.awaa.domlauncher/icons/com.android.calendar.png'`<br>
+`window.installedapps.getIcon({package:'com.android.calendar', success:iconGenerated});`
+
+---
+
+## **Get Icons:** 
 
 `window.installedapps.getIcons({success:iconsGenerated});`
 
-Success returns true when complete.  Application icons are saved to the applications data folder under their package name.    
+Success returns app list array described below. Application icons are saved to the applications data folder under their package name.    
 
 `file:///data/data/com.awaa.domlauncher/icons/imageFileName.png`
 
