@@ -19,12 +19,4 @@ All this does is retrieve the current top level folder names of each DMD project
 
 To load up a new DOMod simply pass one of the names provided via the .getDMD() call.
 
----
-
-## **Restart:** 
-
-`window.doml.restart();`
-
-Simply restarts the application.
-
  
