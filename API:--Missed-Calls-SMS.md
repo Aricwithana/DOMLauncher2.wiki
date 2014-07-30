@@ -19,8 +19,8 @@ The timer disables and re-enables automatically when application is paused and r
 `@flag - String, 'sms/calls'`<br>
 `@callback - Int, function name when timer fires.`<br>
 `@return - String, 'enabled'`<br>
-`window.missedcomm.disable({flag:'calls', success:mCommSucc});`
-`window.missedcomm.disable({flag:'sms', success:mCommSucc});`
+`window.missedcomm.calls({flag:'disable', callback:'missedCallsChange', success:mCommSucc});`
+`window.missedcomm.sms({flag:'disable', callback:'missedSMSChange',  success:mCommSucc});`
 
 ---
 
