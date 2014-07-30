@@ -1,4 +1,4 @@
-DOMLauncher 2.0.0
+DOMLauncher 2.0.1
 
 DOMLauncher is a cutting edge web technologies based Android launcher combing two of the industries top rated software packages:  Cordova & Crosswalk.
 
