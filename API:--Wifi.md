@@ -29,6 +29,12 @@ Notice that the triggered function is passed as a string.  This is because the s
 
 ---
 
+## **Stop:** 
+
+`window.wificontrols.stop({});`
+
+---
+
 ## **Check:** 
 
 `@return - String, 'enabled/disabled'`<br>
