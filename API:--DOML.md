@@ -15,7 +15,7 @@ All this does is retrieve the current top level folder names of each DMD project
 
 ## **Set:** 
 
-`window.doml.setDMD({name:'Tutorial'});`
+`window.doml.setDMD({name:'Tutorial', success:inCaseOfError});`
 
 To load up a new DOMod simply pass one of the names provided via the .getDMD() call.
 
