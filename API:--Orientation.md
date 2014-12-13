@@ -1,20 +1,22 @@
-The Crosswalk Team has implemented many Web APIs, the big one for DOMLauncher being screen orientation.
-
 By default, DMDs rotate.  Orientation locks can be set on DMD load. 
+
+Uses 3rd party plugin:
+
+https://github.com/yoik/cordova-yoik-screenorientation
 
 ---
 
 ## **Quick Calls**
 
-`screen.unlockOrientation();`<br>
-`screen.lockOrientation('portrait');`<br>
-`screen.lockOrientation('landscape');`
+`lockOrientation(ORIENTATION_STRING)`<br>
+`unlockOrientation()`<br>
+`orientation (ORIENTATION_STRING)`
 
----
+## **Note**
 
-http://www.w3.org/TR/screen-orientation/
+`screen.currOrientation`
 
-The one thing missing is to simply be able to variable return the current orientation.  Bug has been submitted to Crosswalk team. 
+This is an added stored variable applied to the 3rd party plugin.  The current ways to return the current orientation doesn't tell you if the orientation is locked or unlocked.  This variable stores the current orientation name string or the string 'unlocked'.
 
 
 
