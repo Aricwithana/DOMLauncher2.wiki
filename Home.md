@@ -13,7 +13,7 @@ Both of these can be done but are beyond my current ability/time to do so.  I pe
 
 NOTE!!
 
-There is a bug in the file plugin where a times it is unresponsive and thus blocks the system from running.  Included in the default DOMod and all DOMods until further notice will need, a simple catch at load that after a specific time allotment the DOMod refreshes. 
+There is a bug in the file plugin where at times it is unresponsive and thus blocks the system from running.  Included in the default DOMod and all DOMods until further notice will need, a simple catch at load that after a specific time allotment the DOMod refreshes. 
 
 Checkout the Default DOMod repository for the code.  Sorry for the inconvenience.
 
